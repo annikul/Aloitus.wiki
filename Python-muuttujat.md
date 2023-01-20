@@ -9,7 +9,7 @@ Ohjelmissa käytetään yksinkertaisia muuttujia (variable of simple data type),
 Kokonaisluku | osallistujat = 4 | tietotyyppi **int**
 Liukuluku | lampotila = 25.5 | tietotyyppi ***loat**
 Merkkijono | etunimi = Kullervo | tietotyyppi **string**, arvo kirjoitetaan puolilainausmerkkien `'`tai lainausmerkkien `"`sisälle
-Totuusarvo | pois_kaytosta = True | tietotyyppu boolean, vaihtoehdit **True** (tosi) ja **False** (epätosi)
+Totuusarvo | pois_kaytosta = True | tietotyyppi boolean, vaihtoehdit **True** (tosi) ja **False** (epätosi)
 
 ## Tietotyypin muuttaminen
 
