@@ -114,3 +114,30 @@ ja 3 karkkia jää yli.
 ```
 
 ## Muuttujat
+Muuttujassa voi olla merkkijono, lukuarvo tai jonkin muun tyyppistä tietoa. Muuttujalle annetaan aluksi arvo = -merkinnällä. Tämän jälkeen 
+muuttujan arvoa voi käyttää myöhemmin ohjelmassa tai muuttujalle voi antaa uuden arvon. Muuttujan nimi on ohjelmoijan päätettävissä, ja hyvä nimi kertoo, mitä muuttuja sisältää. Muuttujan nimessä voi olla kirjaimia, numeroita ja alaviivoja, mutta se ei saa alkaa numerolla.
+
+
+Ohjelmaan syötetyt koodit:
+```python
+# Muuttujia ovat nimi, vuosi, ika ja arvot Henrikki, 1672, 25
+nimi = "Henrikki"
+vuosi = 1672
+ika = 25
+
+# Ohjelma tulostaa terminaaliin muuttujien tilalle niille laitetut arvot
+print(nimi, "on urhea ritari,")
+print("syntynyt vuonna", vuosi, "kaukana täältä.")
+print(nimi, "on tämän pelin sankari.")
+print("Nyt", nimi, "on", ika, "vuotta vanha,")
+print("eletään vuotta", vuosi + ika, "siis.")
+````
+
+Ohjelma tulostaa:
+```
+Henrikki on urhea ritari,
+syntynyt vuonna 1672 kaukana täältä.
+Henrikki on tämän pelin sankari.
+Nyt Henrikki on 25 vuotta vanha,
+eletään vuotta 1697 siis.
+```
