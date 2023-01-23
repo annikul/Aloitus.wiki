@@ -112,3 +112,5 @@ Jos 6 lasta saavat 45 karkkia,
 kukin lapsi saa 7 karkkia
 ja 3 karkkia jää yli.
 ```
+
+## Muuttujat
