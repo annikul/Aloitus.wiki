@@ -1,4 +1,5 @@
 ## Ehtolauseke
+
 Ohjelmaan syötetyt koodit:
 ```python
 # Tulostaa Tervetuloa! Ohjelma tulostaa aina  sen mikä ('') sisällä
@@ -30,6 +31,7 @@ Yritä uudestaan...
 ```
 
 ## Merkkijono
+
 Ohjelmaan syötetyt koodit:
 ```python
 # Merkkijonoja ovat esimerkiksi "abc", "Uolevi" ja "kas vain!". Merkkijonoa ympäröivät lainausmerkit (") tai heittomerkit (')
@@ -114,6 +116,7 @@ ja 3 karkkia jää yli.
 ```
 
 ## Muuttujat
+
 Muuttujassa voi olla merkkijono, lukuarvo tai jonkin muun tyyppistä tietoa. Muuttujalle annetaan aluksi arvo = -merkinnällä. Tämän jälkeen 
 muuttujan arvoa voi käyttää myöhemmin ohjelmassa tai muuttujalle voi antaa uuden arvon. Muuttujan nimi on ohjelmoijan päätettävissä, ja hyvä nimi kertoo, mitä muuttuja sisältää. Muuttujan nimessä voi olla kirjaimia, numeroita ja alaviivoja, mutta se ei saa alkaa numerolla.
 
@@ -140,4 +143,36 @@ syntynyt vuonna 1672 kaukana täältä.
 Henrikki on tämän pelin sankari.
 Nyt Henrikki on 25 vuotta vanha,
 eletään vuotta 1697 siis.
+```
+
+## Muuttuja käyttäjältä
+
+# Muuttujan arvon voi kysyä käyttäjältä funktiolla **input**. Seuraavassa käyttäjä antaa **input** funktiolle arvoksi Leo ja Heippa
+
+Ohjelmaan syötetyt koodit:
+```python
+# Tulostaa Nimi: Ohjelma kysyy siis käyttäjältä nimeä. Tähän vastataan terminaalissa. esim Leo
+# inputilla kysytään käyttäjältä jotain. esim. Nimi tai Mikä on nimesi?
+nimi = input("Nimi: ")
+
+# Tulostaa viesti: Ohjelma kysyy siis käyttäjältä viestiä Tähän vastataan terminaalissa. esim Heippa
+viesti = input("Viesti: ")
+
+# Tulostaa nimen eli Leo ja sanoo:
+print(nimi, "sanoo:")
+
+# Tulostaa Heippa, Heippa, Heippa
+print(viesti)
+print(viesti)
+print(viesti)
+```
+
+Ohjelma tulostaa:
+```
+Nimi: Leo
+Viesti: Heippa
+Leo sanoo:
+Heippa
+Heippa
+Heippa
 ```
