@@ -176,3 +176,34 @@ Heippa
 Heippa
 Heippa
 ```
+
+Ohjelmaan syötetyt koodit:
+```python
+# Tulostaa Nimi: Ohjelma kysyy siis käyttäjältä muuttujan nimi nimeä. Tähän vastataan terminaalissa. esim. Leo
+nimi = input("Nimi: ")
+
+# Tulostaa muuttujan jonka käyttäjä antoi nimelle. esim Leo
+print(nimi)
+
+# Muuttujan arvoksi muuttuu LeoLeo
+nimi = nimi + nimi
+
+# Tulostaa muuttujan jonka käyttäjä antoi nimelle kaksi kertaa. esim leoleo
+print(nimi)
+
+# Muuttujan arvoksi muuttuu LeoLeoLeoLeo
+nimi = nimi + nimi
+
+# Tulostaa muuttujan jonka käyttäjä antoi nimelle 4k ertaa. esim LeoLeoLeoLeo
+print(nimi)
+```
+
+Ohjelma tulostaa:
+```
+Nimi: leo
+leo
+leoleo
+leoleoleoleo
+```
+
+## Funktio
