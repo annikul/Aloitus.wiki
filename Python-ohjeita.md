@@ -1,4 +1,5 @@
 ## Ehtolauseke
+Ohjelmaan syötetyt koodit:
 ```python
 # Tulostaa Tervetuloa! Ohjelma tulostaa aina  sen mikä ('') sisällä
 print('Tervetuloa!') 
@@ -15,13 +16,13 @@ else:
 # Tunnussana ei ollut python
     print("Yritä uudestaan...")
 ```
-Kirjoitin oikean tunnussanan
+Kirjoitin oikean tunnussanan. Ohjelma tulostaa:
 ```
 Tervetuloa!
 kirjoita tunnussana python
 Matka voi alkaa...
 ```
-Kirjoitin väärän tunnussanan
+Kirjoitin väärän tunnussanan. Ohjelma tulostaa:
 ```
 Tervetuloa!
 kirjoita tunnussana kookos
@@ -29,6 +30,7 @@ Yritä uudestaan...
 ```
 
 ## Merkkijono
+Ohjelmaan syötetyt koodit:
 ```python
 # Merkkijonoja ovat esimerkiksi "abc", "Uolevi" ja "kas vain!". Merkkijonoa ympäröivät lainausmerkit (") tai heittomerkit (')
 # Merkkijonoja voi yhdistää +-merkillä: "esi" + "merkki" tarkoittaa samaa kuin "esimerkki".
@@ -38,6 +40,8 @@ print("esi" + "merkki")
 print("t" + "e" + "s" + "t" + "i")
 print("Ohjelma päättyy...")
 ```
+
+Ohjelma tulostaa:
 ```
 Ohjelma alkaa...
 eka toka kolmas
@@ -46,6 +50,7 @@ testi
 Ohjelma päättyy...
 ```
 
+Ohjelmaan syötetyt koodit:
 ```python
 # \"Hei\" tarkoittaa että sanaan tulee terminaalissa heittomerkit ""
 print("\"Hei\" on merkkijono")
@@ -56,11 +61,54 @@ print("eka\ntoka\nkolmas")
 # kaksi \\ tarkoittaa kenoviivaa
 print("c:\\python\\testi.py")
 ```
-```
 
+Ohjelma tulostaa:
+```
 "Hei" on merkkijono
 eka
 toka
 kolmas
 c:\python\testi.py
+```
+
+## Lukuarvoja
+
+Kokonaisluvun ja liukuluvun ero on siinä, että liukuluvussa on desimaaliosa. Kokonaislukuja ovat esimerkiksi 12, -275 ja 32700, ja liukulukuja ovat esimerkiksi 1.25, 124.0 ja -9239.11.
+
+Lukuarvoilla voi laskea seuraavien laskutoimitusten ja sulkujen avulla:
+| selitys | esimerkki | tulos |
+|---|---|---|
+| yhteenlasku | 3 + 4 | 7 |
+| vähennyslasku | 7 - 20 | -13 |
+| kertolasku | 11 * 8 | 88
+| jakolasku | 17 / 4 | 4.25
+| jakolaskun kokonaisosa | 17 // 4 | 4
+| jakojäännös | 17 % 4 | 1
+| potenssilasku | 2 ** 5 | 32
+
+Ohjelmaan syötetyt koodit:
+```python
+print(1 + 2 + 3 + 4 + 5)
+print(0.01 + 12.783 * (89 - 13))
+print("Vuodessa on:")
+print(365, "päivää")
+print(365 * 24, "tuntia")
+print(365 * 24 * 60, "minuuttia")
+print(365 * 24 * 60 * 60, "sekuntia")
+print("Jos 6 lasta saavat 45 karkkia,")
+print("kukin lapsi saa", 45 // 6, "karkkia")
+print("ja", 45 % 6, "karkkia jää yli.")
+```
+Ohjelma tulostaa:
+```
+15
+971.5179999999999 
+Vuodessa on:
+365 päivää
+8760 tuntia
+525600 minuuttia
+31536000 sekuntia
+Jos 6 lasta saavat 45 karkkia,
+kukin lapsi saa 7 karkkia
+ja 3 karkkia jää yli.
 ```
