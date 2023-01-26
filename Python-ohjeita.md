@@ -75,7 +75,7 @@ c:\python\testi.py
 
 ## Lukuarvoja
 
-Kokonaisluvun ja liukuluvun ero on siinä, että liukuluvussa on desimaaliosa. Kokonaislukuja ovat esimerkiksi 12, -275 ja 32700, ja liukulukuja ovat esimerkiksi 1.25, 124.0 ja -9239.11.
+-Kokonaisluvun ja liukuluvun ero on siinä, että liukuluvussa on desimaaliosa. Kokonaislukuja ovat esimerkiksi 12, -275 ja 32700, ja liukulukuja ovat esimerkiksi 1.25, 124.0 ja -9239.11.
 
 Lukuarvoilla voi laskea seuraavien laskutoimitusten ja sulkujen avulla:
 | selitys | esimerkki | tulos |
@@ -117,7 +117,7 @@ ja 3 karkkia jää yli.
 
 ## Muuttujat
 
-Muuttujassa voi olla merkkijono, lukuarvo tai jonkin muun tyyppistä tietoa. Muuttujalle annetaan aluksi arvo = -merkinnällä. Tämän jälkeen 
+-Muuttujassa voi olla merkkijono, lukuarvo tai jonkin muun tyyppistä tietoa. Muuttujalle annetaan aluksi arvo = -merkinnällä. Tämän jälkeen 
 muuttujan arvoa voi käyttää myöhemmin ohjelmassa tai muuttujalle voi antaa uuden arvon. Muuttujan nimi on ohjelmoijan päätettävissä, ja hyvä nimi kertoo, mitä muuttuja sisältää. Muuttujan nimessä voi olla kirjaimia, numeroita ja alaviivoja, mutta se ei saa alkaa numerolla.
 
 
@@ -147,7 +147,7 @@ eletään vuotta 1697 siis.
 
 ## Muuttuja käyttäjältä
 
-# Muuttujan arvon voi kysyä käyttäjältä funktiolla **input**. Seuraavassa käyttäjä antaa **input** funktiolle arvoksi Leo ja Heippa
+-Muuttujan arvon voi kysyä käyttäjältä funktiolla **input**. Seuraavassa käyttäjä antaa **input** funktiolle arvoksi Leo ja Heippa
 
 Ohjelmaan syötetyt koodit:
 ```python
@@ -207,3 +207,12 @@ leoleoleoleo
 ```
 
 ## Funktio
+
+| funktio | toiminta |
+|---|---|
+len | laskee merkkijonon merkkien määrän
+int | muuttaa arvon kokonaisluvuksi
+float | muuttaa arvon liukuluvuksi
+str | muuttaa arvon merkkijonoksi
+round | pyöristää luvun halutulle tarkkuudelle
+abs | laskee luvun itseisarvon
