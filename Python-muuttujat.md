@@ -7,7 +7,7 @@ Ohjelmissa käytetään yksinkertaisia muuttujia (variable of simple data type),
 | Tyyppi | Esimerkki | Huomautukset |
 |---|---|---|
 Kokonaisluku | osallistujat = 4 | tietotyyppi **int**
-Liukuluku | lampotila = 25.5 | tietotyyppi ***loat**
+Liukuluku | lampotila = 25.5 | tietotyyppi ***float**
 Merkkijono | etunimi = Kullervo | tietotyyppi **string**, arvo kirjoitetaan puolilainausmerkkien `'`tai lainausmerkkien `"`sisälle
 Totuusarvo | pois_kaytosta = True | tietotyyppi boolean, vaihtoehdit **True** (tosi) ja **False** (epätosi)
 
