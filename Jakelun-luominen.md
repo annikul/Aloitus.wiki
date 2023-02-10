@@ -19,4 +19,4 @@ Jotta sovelluksen vaatimat kirjastot eivät sotkisi koneen muiden Python-ohjelmi
 
 Sovellus saattaa käyttää kirjastoja. Python-terminologiassa kaikki Python-tiedostot, joita ohjelma käyttää, ovat moduuleja (module). Yleisesti käytetään kuitenkin termiä kirjasto, kun tarkoitetaan erikseen ladattavaa Python tiedostoa, jonka joku toinen on kirjoittanut yleiseen käyttöön. Kirjasto voi olla ulkoinen kirjasto, joka on otettava käyttöön erikseen asentamalla tai sisäinen kirjasto, joka tulee Python-tulkin mukana.
 
-Esimerkiksi jos sovellus tarvitsee ***Qt***-käyttöliittymän kirjastoja, ne asennetaan komennolla `pip install PyQt5`. Ennen kirjastojen asennusta kannattaa päivittä kirjastojen asennusohjelma komennolla `pip install --upgrade pip`.
+Esimerkiksi jos sovellus tarvitsee **Qt**-käyttöliittymän kirjastoja, ne asennetaan komennolla `pip install PyQt5`. Ennen kirjastojen asennusta kannattaa päivittä kirjastojen asennusohjelma komennolla `pip install --upgrade pip`.
