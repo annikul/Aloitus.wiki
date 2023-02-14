@@ -1,5 +1,5 @@
 ## Komento `print`. 
-### Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
+Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
 ```python
 print('Moi kaikki!')
