@@ -105,7 +105,7 @@ Moi, Pauli Python!
 Pauli Python on aika kiva nimi.
 ```
 
-### `print`-komennolla annetaan merkkijono, johon on yhdistetty valmista tekstiä ja käyttäjän syöte. Nämä on yhdistetty toisiinsa `+` joka yhdistää kaksi merkkijonoa yhdeksi uudeksi merkkijonoksi. Merkkijonoja voidaan yhdistää muuttujien arvoihin vapaasti.
+### `print`-komennolla annetaan merkkijono, johon on yhdistetty valmista tekstiä ja käyttäjän syöte. Nämä on yhdistetty toisiinsa `+` joka yhdistää kaksi merkkijonoa yhdeksi uudeksi merkkijonoksi. Merkkijonoja voidaan yhdistää muuttujien arvoihin vapaasti. `nimi = muuttuja`
 
 ```python
 nimi = input('Anna nimesi: ')
@@ -116,5 +116,61 @@ Ohjelma tulostaa:
 Anna nimesi: tähän käyttäjä antaa nimensä esim. Leo jonka jälkeen tulostuu
 Moi Leo! Varmistan vielä: nimesi on siis Leo?
 ```
+
+### Ohjelmassa voi lukea useamman eri syötteen. Huomaa, että jokainen `input`-komennon kysymä merkkijono tallennetaan eri muuttujaan.
+
+```python
+nimi = input("Anna nimesi: ")
+sposti = input("Anna sähköpostiosoitteesi: ")
+lempinimi = input("Anna lempinimesi: ")
+
+print("Varmistetaan vielä, että tiedot menivät oikein")
+print("Nimesi: " + nimi)
+print("Sähköpostiosoitteesi: " + sposti)
+print("Lempinimesi: " + lempinimi)
+```
+Ohjelma tulostaa:
+```
+Anna nimesi: tähän käyttäjä antaa nimensä esim. Nassu jonka jälkeen tulostuu
+Anna sähköpostiosoitteesi: tähän käyttäjä antaa s.postinsa esim. nassu@gmail.com jonka jälkeen tulostuu
+Anna lempinimesi: tähän käyttäjä antaa lempinimensä esim. naskali jonka jälkeen tulostuu
+Varmistetaan vielä, että tiedot menivät oikein
+Nimesi: Nassu
+Sähköpostiosoitteesi: nassu@gmail.com
+Lempinimesi: naskali
+```
+
+### Jos samaan muuttujaan luetaan syöte useamman kerran, uusi arvo ylikirjoittaa aina edellisen. 
+
+```python
+osoite = input("Mikä on osoitteesi? ")
+print("Asut siis osoitteessa " + osoite)
+
+osoite = input("Anna uusi osoite: ")
+print("Osoite on nyt " + osoite)
+```
+Ohjelma tulostaa:
+```
+Mikä on osoitteesi? Pythonpolku 1 A 10
+Asut siis osoitteessa Pythonpolku 1 A 10
+Anna uusi osoite: Uusikatu 999
+Osoite on nyt Uusikatu 999
+```
+
+### Jos samaan muuttujaan luetaan kaksi syötettä peräkkäin, ei ensimmäisenä syötettyyn arvoon siis pääse enää käsiksi.
+
+```python
+osoite = input("Mikä on osoitteesi? ")
+osoite = input("Anna uusi osoite: ")
+
+print("Osoite on nyt " + osoite)
+```
+Ohjelma tulostaa:
+```
+Mikä on osoitteesi? Pythonpolku 10
+Anna uusi osoite: Ohjelmoijanraitti 230
+Osoite on nyt Ohjelmoijanraitti 230
+```
+
 
 
