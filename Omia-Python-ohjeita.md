@@ -72,4 +72,15 @@ Tuntien määrä vuodessa:
 8760
 ```
 
-##
+## Komento `ìnput`
+### Kysytään käyttäjältä jotain. `Syöte` tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
+
+```python
+nimi = input("Anna nimesi: ")
+print("Moi vaan, " + nimi)
+```
+Ohjelma tulostaa:
+```
+Anna nimesi: tähän käyttäjä antaa nimensä esim. Pekka Python jonka jälkeen tulostuu
+Moi vaan, Pekka Python
+```
