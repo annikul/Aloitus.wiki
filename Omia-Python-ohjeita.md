@@ -172,5 +172,33 @@ Anna uusi osoite: Ohjelmoijanraitti 230
 Osoite on nyt Ohjelmoijanraitti 230
 ```
 
+### Voimme tallentaa muuttujiin mitä tahansa sellaista tietoa, jota tarvitaan ohjelmassa myöhemmin.
+### Muuttuja luodaan Pythonissa seuraavasti: muuttujan_nimi = input('...')
+### Tässä ... tarkoittaa arvoa, joka tallennetaan muuttujaan jonka käyttäjä antaa. `input` on funktio joka ottaa yhden parametrin (Anna nimesi on tässä parametri) joka tulostetaan käyttäjälle terminaalissa esim. ***anna nimesi*** ja palauttaa käyttäjän syötteen muuttujaan
 
+```python
+nimi = input("Anna nimesi: ")
+print("Moi, " + nimi)
+```
+Ohjelma tulostaa: 
+```
+Anna nimesi: tähän käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
+Moi, Lenni
+```
 
+### Muuttujille voidaan antaa arvoja myös esimerkiksi näin.
+-Tässä tapauksessa muuttujan arvo ei tule käyttäjältä vaan se on sama ohjelman jokaisella suoritus kerralla.
+
+```python
+etunimi = "Pekka"
+sukunimi = "Pythonen"
+
+nimi = etunimi + " " + sukunimi
+
+print(nimi)
+```
+Ohjelma tulostaa:
+```
+Pekka Pythonen
+
+```
