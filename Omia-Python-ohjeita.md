@@ -33,7 +33,8 @@ Ohjelma tulostaa:
 "Heti takaisin", poliisi huusi.
 ```
 
-### Laskutoimitukset. Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
+## Laskutoimitukset. 
+### Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
 
 ```python
 print(2 + 5)
@@ -72,8 +73,8 @@ Tuntien määrä vuodessa:
 8760
 ```
 
-## Komento `ìnput`
-### Kysytään käyttäjältä jotain. `Syöte` tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
+## Komento `input`
+### Kysytään käyttäjältä jotain. ***Syöte*** tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
 
 ```python
 nimi = input("Anna nimesi: ")
@@ -84,3 +85,30 @@ Ohjelma tulostaa:
 Anna nimesi: tähän käyttäjä antaa nimensä esim. Pekka Python jonka jälkeen tulostuu
 Moi vaan, Pekka Python
 ```
+
+## Muuttujat
+### Edellisessä ohjelmassa esiintyvä nimi on ***muuttuja***. Muuttujalla tarkoitetaan paikkaa, johon voidaan tallentaa jokin ***arvo*** kuten merkkijono tai lukuarvo. (esim. edellä tehdyt) Tämä arvo voidaan myöhemmin lukea tai sitten voidaan muuttaa.
+### Muuttujat voi nimetä vapaasti, tiettyjä Python-kielen asettamia rajoituksia noudattaen.
+
+### Muuttujaan viittaaminen. Muuttujaan voidaan viitata ohjelmassa useasti.
+
+```python
+nimi = input("Anna nimesi: ")
+
+nimi = input("Anna nimesi: ")
+
+print("Moi,", nimi)
+print(nimi, " on aika kiva nimi.")
+
+**TAI**
+
+nimi = input("Anna nimesi: ")
+
+print("Moi, " + nimi + "!")
+print(nimi + " on aika kiva nimi.")
+```
+Ohjelma tulostaa:
+```
+Anna nimesi: tähän käyttäjä antaa nimensä esim. Pauli Python jonka jälkeen tulostuu
+Moi, Pauli Python!
+Pauli Python on aika kiva nimi.
