@@ -1,5 +1,5 @@
 ## Komento `print`. 
-Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
+### -Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
 ```python
 print('Moi kaikki!')
@@ -9,7 +9,7 @@ Ohjelma tulostaa:
 Moi kaikki!
 ```
 
-### Jos kirjoitat monta komentoa peräkkäin, ne suoritetaan järjestyksessä ylhäältä alas.
+Jos kirjoitat monta komentoa peräkkäin, ne suoritetaan järjestyksessä ylhäältä alas.
 
 ```python
 print("Tervetuloa opettelemaan ohjelmointia!")
@@ -23,7 +23,7 @@ Aluksi harjoitellaan print-komennon käyttöä.
 Tämä ohjelma tulostaa ruudulle kolme riviä tekstiä. 
 ```
 
-### Teksti lainausmerkkeihin. Laita tuplahipsut.
+-Teksti lainausmerkkeihin. Laita tuplahipsut.
 
 ```python
 print('"Heti takaisin", poliisi huusi.') 
@@ -34,7 +34,7 @@ Ohjelma tulostaa:
 ```
 
 ## Laskutoimitukset. 
-### Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
+-Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
 
 ```python
 print(2 + 5)
