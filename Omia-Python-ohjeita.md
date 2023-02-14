@@ -1,4 +1,4 @@
-## Komento ***print***. 
+## Komento `print`. 
 ### Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
 ```python
@@ -23,3 +23,53 @@ Aluksi harjoitellaan print-komennon käyttöä.
 Tämä ohjelma tulostaa ruudulle kolme riviä tekstiä. 
 ```
 
+### Teksti lainausmerkkeihin. Laita tuplahipsut.
+
+```python
+print('"Heti takaisin", poliisi huusi.') 
+```
+Ohjelma tulostaa:
+```
+"Heti takaisin", poliisi huusi.
+```
+
+### Laskutoimitukset. Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
+
+```python
+print(2 + 5)
+print(3 * 3)
+print(2 + 2 * 10)
+````
+Ohjelma tulostaa:
+```
+7
+9
+22
+```
+
+### Lainausmerkeillä merkitään merkkijono, joka tulostetaan ruudulle sellaisenaan.
+
+```python
+print(2 + 2 * 10)
+print("2 + 2 * 10")
+```
+Ohjelma tulostaa:
+```
+22
+2 + 2 * 10
+```
+
+Esimerkki merkkijonosta ja laskutoimituksesta:
+
+```python
+print("Tuntien määrä vuodessa:")
+# vuodessa on 365 päivää ja jokaisessa 24 tuntia
+print(365*24)
+```
+Ohjelma tulostaa:
+```
+Tuntien määrä vuodessa:
+8760
+```
+
+##
