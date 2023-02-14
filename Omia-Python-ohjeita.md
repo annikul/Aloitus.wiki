@@ -95,15 +95,6 @@ Moi vaan, Pekka Python
 ```python
 nimi = input("Anna nimesi: ")
 
-nimi = input("Anna nimesi: ")
-
-print("Moi,", nimi)
-print(nimi, " on aika kiva nimi.")
-
-**TAI**
-
-nimi = input("Anna nimesi: ")
-
 print("Moi, " + nimi + "!")
 print(nimi + " on aika kiva nimi.")
 ```
