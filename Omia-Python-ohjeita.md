@@ -73,7 +73,7 @@ Tuntien määrä vuodessa:
 8760
 ```
 
-## Komento `input`
+## Funktio `input`
 ### Kysytään käyttäjältä jotain. ***Syöte*** tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
 
 ```python
@@ -182,7 +182,7 @@ print("Moi, " + nimi)
 ```
 Ohjelma tulostaa: 
 ```
-Anna nimesi: tähän käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
+Anna nimesi: käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
 Moi, Lenni
 ```
 
@@ -200,5 +200,27 @@ print(nimi)
 Ohjelma tulostaa:
 ```
 Pekka Pythonen
+```
 
+## Muuttujan arvon muuttaminen.
+### Muuttujan arvo voi nimensä mukaisesti muuttua. Niin kuin edellisessä osassa todettiin, uusi arvo ylikirjoittaa vanhan arvon.
+-Esimerkiksi seuraavassa ohjelmassa muuttuja sana saa kolme eri arvoa. Muuttujan sisältö siis vaihtuu jokaisen sijoituksen yhteydessä
+
+```phyton
+sana = input("Anna sana: ")
+print(sana)
+
+sana = input("Anna toinen sana: ")
+print(sana)
+
+sana = "kaappi"
+print(sana)
+```
+Ohjelma tulostaa:
+```
+Anna sana: käyttäjä antaa sanan esim. tyyny jonka jälkeen tulostuu
+tyyny
+Anna toinen sana: käyttäjä antaa toisen sanan esim. peitto jonka jälkeen tulostuu
+peitto
+kaappi
 ```
