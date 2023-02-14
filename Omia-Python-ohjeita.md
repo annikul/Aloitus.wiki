@@ -1,5 +1,5 @@
 ## Komento `print`. 
-### -Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
+-Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
 ```python
 print('Moi kaikki!')
@@ -9,7 +9,7 @@ Ohjelma tulostaa:
 Moi kaikki!
 ```
 
-Jos kirjoitat monta komentoa peräkkäin, ne suoritetaan järjestyksessä ylhäältä alas.
+-Jos kirjoitat monta komentoa peräkkäin, ne suoritetaan järjestyksessä ylhäältä alas.
 
 ```python
 print("Tervetuloa opettelemaan ohjelmointia!")
@@ -48,7 +48,7 @@ Ohjelma tulostaa:
 22
 ```
 
-### Lainausmerkeillä merkitään merkkijono, joka tulostetaan ruudulle sellaisenaan.
+-Lainausmerkeillä merkitään merkkijono, joka tulostetaan ruudulle sellaisenaan.
 
 ```python
 print(2 + 2 * 10)
@@ -60,7 +60,7 @@ Ohjelma tulostaa:
 2 + 2 * 10
 ```
 
-Esimerkki merkkijonosta ja laskutoimituksesta:
+-Esimerkki merkkijonosta ja laskutoimituksesta:
 
 ```python
 print("Tuntien määrä vuodessa:")
@@ -74,7 +74,7 @@ Tuntien määrä vuodessa:
 ```
 
 ## Funktio `input`
-### Kysytään käyttäjältä jotain. ***Syöte*** tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
+-Kysytään käyttäjältä jotain. ***Syöte*** tarkoittaa tietoa, jonka ohjelman käyttäjä antaa ohjelmalle.
 
 ```python
 nimi = input("Anna nimesi: ")
@@ -87,10 +87,10 @@ Moi vaan, Pekka Python
 ```
 
 ## Muuttujat
-### Edellisessä ohjelmassa esiintyvä nimi on ***muuttuja***. Muuttujalla tarkoitetaan paikkaa, johon voidaan tallentaa jokin ***arvo*** kuten merkkijono tai lukuarvo. (esim. edellä tehdyt) Tämä arvo voidaan myöhemmin lukea tai sitten voidaan muuttaa.
-### Muuttujat voi nimetä vapaasti, tiettyjä Python-kielen asettamia rajoituksia noudattaen.
+-Edellisessä ohjelmassa esiintyvä nimi on ***muuttuja***. Muuttujalla tarkoitetaan paikkaa, johon voidaan tallentaa jokin ***arvo*** kuten merkkijono tai lukuarvo. (esim. edellä tehdyt) Tämä arvo voidaan myöhemmin lukea tai sitten voidaan muuttaa.
+-Muuttujat voi nimetä vapaasti, tiettyjä Python-kielen asettamia rajoituksia noudattaen.
 
-### Muuttujaan viittaaminen. Muuttujaan voidaan viitata ohjelmassa useasti.
+-Muuttujaan viittaaminen. Muuttujaan voidaan viitata ohjelmassa useasti.
 
 ```python
 nimi = input("Anna nimesi: ")
@@ -105,7 +105,7 @@ Moi, Pauli Python!
 Pauli Python on aika kiva nimi.
 ```
 
-### `print`-komennolla annetaan merkkijono, johon on yhdistetty valmista tekstiä ja käyttäjän syöte. Nämä on yhdistetty toisiinsa `+` joka yhdistää kaksi merkkijonoa yhdeksi uudeksi merkkijonoksi. Merkkijonoja voidaan yhdistää muuttujien arvoihin vapaasti. `nimi = muuttuja`
+-`print`-komennolla annetaan merkkijono, johon on yhdistetty valmista tekstiä ja käyttäjän syöte. Nämä on yhdistetty toisiinsa `+` joka yhdistää kaksi merkkijonoa yhdeksi uudeksi merkkijonoksi. Merkkijonoja voidaan yhdistää muuttujien arvoihin vapaasti. `nimi = muuttuja`
 
 ```python
 nimi = input('Anna nimesi: ')
@@ -117,7 +117,7 @@ Anna nimesi: tähän käyttäjä antaa nimensä esim. Leo jonka jälkeen tulostu
 Moi Leo! Varmistan vielä: nimesi on siis Leo?
 ```
 
-### Ohjelmassa voi lukea useamman eri syötteen. Huomaa, että jokainen `input`-komennon kysymä merkkijono tallennetaan eri muuttujaan.
+-Ohjelmassa voi lukea useamman eri syötteen. Huomaa, että jokainen `input`-komennon kysymä merkkijono tallennetaan eri muuttujaan.
 
 ```python
 nimi = input("Anna nimesi: ")
@@ -140,7 +140,7 @@ Sähköpostiosoitteesi: nassu@gmail.com
 Lempinimesi: naskali
 ```
 
-### Jos samaan muuttujaan luetaan syöte useamman kerran, uusi arvo ylikirjoittaa aina edellisen. 
+-Jos samaan muuttujaan luetaan syöte useamman kerran, uusi arvo ylikirjoittaa aina edellisen. 
 
 ```python
 osoite = input("Mikä on osoitteesi? ")
@@ -157,7 +157,7 @@ Anna uusi osoite: Uusikatu 999
 Osoite on nyt Uusikatu 999
 ```
 
-### Jos samaan muuttujaan luetaan kaksi syötettä peräkkäin, ei ensimmäisenä syötettyyn arvoon siis pääse enää käsiksi.
+-Jos samaan muuttujaan luetaan kaksi syötettä peräkkäin, ei ensimmäisenä syötettyyn arvoon siis pääse enää käsiksi.
 
 ```python
 osoite = input("Mikä on osoitteesi? ")
@@ -172,9 +172,9 @@ Anna uusi osoite: Ohjelmoijanraitti 230
 Osoite on nyt Ohjelmoijanraitti 230
 ```
 
-### Voimme tallentaa muuttujiin mitä tahansa sellaista tietoa, jota tarvitaan ohjelmassa myöhemmin.
-### Muuttuja luodaan Pythonissa seuraavasti: muuttujan_nimi = input('...')
-### Tässä ... tarkoittaa arvoa, joka tallennetaan muuttujaan jonka käyttäjä antaa. `input` on funktio joka ottaa yhden parametrin (Anna nimesi on tässä parametri) joka tulostetaan käyttäjälle terminaalissa esim. ***anna nimesi*** ja palauttaa käyttäjän syötteen muuttujaan
+-Voimme tallentaa muuttujiin mitä tahansa sellaista tietoa, jota tarvitaan ohjelmassa myöhemmin.
+-Muuttuja luodaan Pythonissa seuraavasti: muuttujan_nimi = input('...')
+-Tässä ... tarkoittaa arvoa, joka tallennetaan muuttujaan jonka käyttäjä antaa. `input` on funktio joka ottaa yhden parametrin (Anna nimesi on tässä parametri) joka tulostetaan käyttäjälle terminaalissa esim. ***anna nimesi*** ja palauttaa käyttäjän syötteen muuttujaan
 
 ```python
 nimi = input("Anna nimesi: ")
@@ -186,7 +186,7 @@ Anna nimesi: käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
 Moi, Lenni
 ```
 
-### Muuttujille voidaan antaa arvoja myös esimerkiksi näin.
+-Muuttujille voidaan antaa arvoja myös esimerkiksi näin.
 -Tässä tapauksessa muuttujan arvo ei tule käyttäjältä vaan se on sama ohjelman jokaisella suoritus kerralla.
 
 ```python
@@ -203,7 +203,7 @@ Pekka Pythonen
 ```
 
 ## Muuttujan arvon muuttaminen.
-### Muuttujan arvo voi nimensä mukaisesti muuttua. Niin kuin edellisessä osassa todettiin, uusi arvo ylikirjoittaa vanhan arvon.
+-Muuttujan arvo voi nimensä mukaisesti muuttua. Niin kuin edellisessä osassa todettiin, uusi arvo ylikirjoittaa vanhan arvon.
 -Esimerkiksi seuraavassa ohjelmassa muuttuja sana saa kolme eri arvoa. Muuttujan sisältö siis vaihtuu jokaisen sijoituksen yhteydessä
 
 ```phyton
