@@ -206,7 +206,7 @@ Pekka Pythonen
 -Muuttujan arvo voi nimensä mukaisesti muuttua. Niin kuin edellisessä osassa todettiin, uusi arvo ylikirjoittaa vanhan arvon.
 -Esimerkiksi seuraavassa ohjelmassa muuttuja sana saa kolme eri arvoa. Muuttujan sisältö siis vaihtuu jokaisen sijoituksen yhteydessä
 
-```phyton
+```python
 sana = input("Anna sana: ")
 print(sana)
 
@@ -222,5 +222,5 @@ Anna sana: käyttäjä antaa sanan esim. tyyny jonka jälkeen tulostuu
 tyyny
 Anna toinen sana: käyttäjä antaa toisen sanan esim. peitto jonka jälkeen tulostuu
 peitto
-kaappi
+kaappi (tätä ei kysytä käyttäjältä koska se on aikaisemmin itse päätetty ylhäällä että sana on kaappi)
 ```
