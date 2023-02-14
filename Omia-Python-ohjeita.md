@@ -103,3 +103,18 @@ Ohjelma tulostaa:
 Anna nimesi: tähän käyttäjä antaa nimensä esim. Pauli Python jonka jälkeen tulostuu
 Moi, Pauli Python!
 Pauli Python on aika kiva nimi.
+```
+
+### `print`-komennolla annetaan merkkijono, johon on yhdistetty valmista tekstiä ja käyttäjän syöte. Nämä on yhdistetty toisiinsa `+` joka yhdistää kaksi merkkijonoa yhdeksi uudeksi merkkijonoksi. Merkkijonoja voidaan yhdistää muuttujien arvoihin vapaasti.
+
+```python
+nimi = input('Anna nimesi: ')
+print('Moi ' + nimi + '! Varmistan vielä: nimesi on siis ' + nimi + '?')
+```
+Ohjelma tulostaa:
+```
+Anna nimesi: tähän käyttäjä antaa nimensä esim. Leo jonka jälkeen tulostuu
+Moi Leo! Varmistan vielä: nimesi on siis Leo?
+```
+
+
