@@ -1,3 +1,6 @@
+## funktioita = input
+## tyyppejä = int = kokonaisluku (27), str = teksti eli silloin on hipsut (Moi)(100), float = liukuluku (27.6)
+
 ## Komento `print` 
 -Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
@@ -338,15 +341,15 @@ Tulos on 250
 ```python
 tulos = 10 * 25.              # Tulostettavan merkkijonon alussa on kirjain **f**, joka tarkoittaa, että 
 print(f"Tulos on {tulos}")    # kyseessä on f-merkkijono. Merkkijonon sisälle on sijoitettu aaltosuluissa
-```                           # muuttuja `tulos`, jonka arvo tulee tulostuvan merkkijonon osaksi. 
+                              # muuttuja `tulos`, jonka arvo tulee tulostuvan merkkijonon osaksi. 
                               # Tulostus on täsmälleen sama kuin aiemmissa esimerkeissä 
-
+```  
 Ohjelma tulostaa:
 ```
 Tulos on 250
 ```
 
--Yksittäisen f-merkkijonon sisälle on mahdollista laittaa useampiakin muuttujia. Esimerkiksi koodi
+-Yksittäisen f-merkkijonon sisälle on mahdollista laittaa useampiakin muuttujia. Esimerkiksi
 
 ```python
 nimi = "Arto"
@@ -358,3 +361,18 @@ Ohjelma tulostaa:
 ```
 Hei Arto, olet 39-vuotias. Asuinpaikkasi on Espoo.
 ```
+
+-Huomaa, että täsmälleen tämän esimerkin kaltaista tulostusta on mahdotonta saada aikaan käyttämällä `print`-komennossa pilkkua:
+
+```python
+nimi = "Arto"
+ika = 39
+kaupunki = "Espoo"
+print("Hei", nimi, ", olet", ika, "-vuotias. Asuinpaikkasi on", kaupunki, ".")
+```
+Ohjelma tulostaa:
+```
+Hei Arto , olet 39 -vuotias. Asuinpaikkasi on Espoo .
+```
+-Tulostuksessa on nyt välilyönti jokaisen erillisen osan välissä ja muutamassa kohdassa se aiheuttaa ongelman. Vaikka pilkullinen muoto `print`-komennosta on joskus kätevä, se aiheuttaa välillä harmaita hiuksia ja silloin on parempi käyttää f-merkkijonoja.
+
