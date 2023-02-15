@@ -340,6 +340,7 @@ tulos = 10 * 25.              # Tulostettavan merkkijonon alussa on kirjain f, j
 print(f"Tulos on {tulos}")    # kyseessä on f-merkkijono. Merkkijonon sisälle on sijoitettu aaltosuluissa
 ```                           # muuttuja tulos, jonka arvo tulee tulostuvan merkkijonon osaksi. 
                               # Tulostus on täsmälleen sama kuin aiemmissa esimerkeissä 
+
 Ohjelma tulostaa:
 ```
 Tulos on 250
