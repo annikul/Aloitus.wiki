@@ -255,7 +255,7 @@ testi!!!
 -Kokonaisluvun ympärille ei kirjoiteta lainausmerkkejä. Itse asiassa luvun ympärille kirjoitettavat lainausmerkit tarkoittavat, että kyseessä ei ole luku vaan merkkijono (joka tosin saattaa sisältää numeroita).
 
 ```python
-ika = 24 # ikä on muuttuja, jonka sisältönä on kokonaisluku
+ika = 24  # `ikä` on muuttuja, jonka sisältönä on kokonaisluku
 print(ika)
 ```
 Ohjelma tulostaa:
@@ -292,10 +292,10 @@ Ohjelma tulostaa:
 200
 100100
 ```
--Kahdelle lukuarvolle + - operaattori siis merkitsee yhteenlaskua, merkkijonoille taas yhdistämistä peräkkäin.
+-Kahdelle lukuarvolle `+` `-` operaattori siis merkitsee yhteenlaskua, merkkijonoille taas yhdistämistä peräkkäin.
 
 ## Arvojen yhdistäminen tulostettaessa
--Seuraava ohjelma ei toimi, koska "Tulos on " ja tulos ovat erityyppisiä:
+-Seuraava ohjelma ei toimi, koska `"Tulos on "` ja `tulos` ovat erityyppisiä:
 
 ```python
 tulos = 10 * 25
@@ -306,7 +306,7 @@ Ohjelma tulostaa:
 ```
 TypeError: unsupported operand type(s) for +: 'str' and 'int'
 ```
--Python kertoo, ettei kahden erityyppisen arvon yhdistäminen toimi. Tässä tapauksessa arvon "Tulos on" tyyppi on merkkijono ja arvon tulos tyyppi on kokonaisluku. Jos haluamme tulostaa yhdellä komennolla merkkijonon ja luvun, yhdistäminen onnistuu kuitenkin muuttamalla luku merkkijonoksi str-funktiolla. Esimerkiksi:
+-Python kertoo, ettei kahden erityyppisen arvon yhdistäminen toimi. Tässä tapauksessa arvon `"Tulos on"` tyyppi on merkkijono ja arvon `tulos` tyyppi on kokonaisluku. Jos haluamme tulostaa yhdellä komennolla merkkijonon ja luvun, yhdistäminen onnistuu kuitenkin muuttamalla luku merkkijonoksi `str`-funktiolla. Esimerkiksi:
 
 ```python
 tulos = 10 * 25
