@@ -242,7 +242,7 @@ testi
 testi!!!
 ```
 
-###Lisää muuttujan nimen valinnasta
+### Lisää muuttujan nimen valinnasta
 Muuttujat kannattaa nimetä niiden käyttötarkoituksen mukaan. Esimerkiksi jos muuttujassa on sana, nimi sana on parempi kuin a.
 
 Python ei rajoita muuttujien nimien pituutta, mutta eräitä muita sääntöjä muuttujien nimiin liittyy. Nimen täytyy alkaa kirjaimella ja se saa sisältää vain kirjaimia, numeroita ja alaviivoja _.
