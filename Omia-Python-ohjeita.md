@@ -243,10 +243,53 @@ testi!!!
 ```
 
 ### Lisää muuttujan nimen valinnasta
-Muuttujat kannattaa nimetä niiden käyttötarkoituksen mukaan. Esimerkiksi jos muuttujassa on sana, nimi sana on parempi kuin a.
+-Muuttujat kannattaa nimetä niiden käyttötarkoituksen mukaan. Esimerkiksi jos muuttujassa on sana, nimi sana on parempi kuin a.
 
-Python ei rajoita muuttujien nimien pituutta, mutta eräitä muita sääntöjä muuttujien nimiin liittyy. Nimen täytyy alkaa kirjaimella ja se saa sisältää vain kirjaimia, numeroita ja alaviivoja _.
+-Python ei rajoita muuttujien nimien pituutta, mutta eräitä muita sääntöjä muuttujien nimiin liittyy. Nimen täytyy alkaa kirjaimella ja se saa sisältää vain kirjaimia, numeroita ja alaviivoja _.
 
-Huomaa myös, että pienet ja isot kirjaimet ovat eri merkkejä. Muuttuja nimi on siis eri muuttuja kuin Nimi tai NIMI.
+-Huomaa myös, että pienet ja isot kirjaimet ovat eri merkkejä. Muuttuja nimi on siis eri muuttuja kuin Nimi tai NIMI.
 
-Pythonissa muuttujien nimet on tapana kirjoittaa pienillä kirjaimilla. Jos nimessä on useita sanoja, niiden välissä on alaviiva.
+-Pythonissa muuttujien nimet on tapana kirjoittaa pienillä kirjaimilla. Jos nimessä on useita sanoja, niiden välissä on alaviiva.
+
+## Kokonaisluvut
+-Kokonaisluvun ympärille ei kirjoiteta lainausmerkkejä. Itse asiassa luvun ympärille kirjoitettavat lainausmerkit tarkoittavat, että kyseessä ei ole luku vaan merkkijono (joka tosin saattaa sisältää numeroita).
+
+```python
+ika = 24 # ikä on muuttuja, jonka sisältönä on kokonaisluku
+print(ika)
+```
+Ohjelma tulostaa:
+```
+24
+```
+
+-Mitä eroa muuttujan tyypeillä siis on, kun seuraava ohjelma tulostaa samat arvot?
+
+```python
+luku1 = 100
+luku2 = "100"
+
+print(luku1)
+print(luku2)
+```
+Ohjelma tulostaa:
+```
+100
+100
+```
+
+-Tyypeillä on merkitystä, koska erilaiset operaatiot vaikuttavat eri tavalla erityyppisiin muuttujiin. Tarkastellaan seuraavaa esimerkkiä:
+
+```python
+luku1 = 100
+luku2 = "100"
+
+print(luku1 + luku1)
+print(luku2 + luku2)
+```
+Ohjelma tulostaa:
+```
+200
+100100
+```
+-Kahdelle lukuarvolle + - operaattori siis merkitsee yhteenlaskua, merkkijonoille taas yhdistämistä peräkkäin.
