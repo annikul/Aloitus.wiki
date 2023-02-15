@@ -329,3 +329,17 @@ Ohjelma tulostaa:
 Tulos on 250
 ```
 -Huomaa, että tässä tapauksessa arvojen väliin ilmestyy automaattisesti yksi välilyönti tulostuksessa.
+
+## Tulostaminen `f`-merkkijonojen avulla
+-Niin sanotut `f`-merkkijonot tarjoavat kolmannen edellisiä joustavamman ja jopa helppokäyttöisemmän tavan tulostuksen muotoiluun.
+
+-Aiempi tekstin ja kokonaisluvun tulostava esimerkki tehtäisiin `f`-merkkijonojen avulla seuraavasti:
+
+```python
+tulos = 10 * 25.              # Tulostettavan merkkijonon alussa on kirjain f, joka tarkoittaa, että kyseessä on f-merkkijono. Merkkijonon 
+print(f"Tulos on {tulos}")    # sisälle on sijoitettu aaltosuluissa muuttuja tulos, jonka arvo tulee tulostuvan merkkijonon osaksi. Tulostus 
+```                           # on täsmälleen sama kuin aiemmissa esimerkeissä 
+Ohjelma tulostaa:
+```
+Tulos on 250
+```
