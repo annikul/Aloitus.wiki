@@ -336,9 +336,10 @@ Tulos on 250
 -Aiempi tekstin ja kokonaisluvun tulostava esimerkki tehtäisiin `f`-merkkijonojen avulla seuraavasti:
 
 ```python
-tulos = 10 * 25.              # Tulostettavan merkkijonon alussa on kirjain f, joka tarkoittaa, että kyseessä on f-merkkijono. Merkkijonon 
-print(f"Tulos on {tulos}")    # sisälle on sijoitettu aaltosuluissa muuttuja tulos, jonka arvo tulee tulostuvan merkkijonon osaksi. Tulostus 
-```                           # on täsmälleen sama kuin aiemmissa esimerkeissä 
+tulos = 10 * 25.              # Tulostettavan merkkijonon alussa on kirjain f, joka tarkoittaa, että 
+print(f"Tulos on {tulos}")    # kyseessä on f-merkkijono. Merkkijonon sisälle on sijoitettu aaltosuluissa
+```                           # muuttuja tulos, jonka arvo tulee tulostuvan merkkijonon osaksi. 
+                              # Tulostus on täsmälleen sama kuin aiemmissa esimerkeissä 
 Ohjelma tulostaa:
 ```
 Tulos on 250
