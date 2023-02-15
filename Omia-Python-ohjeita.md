@@ -1,4 +1,4 @@
-## Komento `print`. 
+## Komento `print` 
 -Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
 
 ```python
@@ -33,7 +33,7 @@ Ohjelma tulostaa:
 "Heti takaisin", poliisi huusi.
 ```
 
-## Laskutoimitukset. 
+## Laskutoimitukset 
 -Jos laitamme `print` komennon sisälle laskutoimituksen, tulostuu ruudulle laskutoimituksen tulos. Laskutoimituksen ympärille ei laiteta lainausmerkkejä `''`. 
 
 ```python
@@ -293,3 +293,26 @@ Ohjelma tulostaa:
 100100
 ```
 -Kahdelle lukuarvolle + - operaattori siis merkitsee yhteenlaskua, merkkijonoille taas yhdistämistä peräkkäin.
+
+## Arvojen yhdistäminen tulostettaessa
+-Seuraava ohjelma ei toimi, koska "Tulos on " ja tulos ovat erityyppisiä:
+
+```python
+tulos = 10 * 25
+# seuraava rivi tuottaa virheen
+print("Tulos on " + tulos)
+```
+Ohjelma tulostaa:
+```
+TypeError: unsupported operand type(s) for +: 'str' and 'int'
+```
+-Python kertoo, ettei kahden erityyppisen arvon yhdistäminen toimi. Tässä tapauksessa arvon "Tulos on" tyyppi on merkkijono ja arvon tulos tyyppi on kokonaisluku. Jos haluamme tulostaa yhdellä komennolla merkkijonon ja luvun, yhdistäminen onnistuu kuitenkin muuttamalla luku merkkijonoksi str-funktiolla. Esimerkiksi:
+
+```python
+tulos = 10 * 25
+print("Tulos on " + str(tulos))
+```
+Ohjelma tulostaa:
+```
+Tulos on 250
+```
