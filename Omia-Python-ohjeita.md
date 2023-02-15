@@ -255,7 +255,7 @@ testi!!!
 -Kokonaisluvun ympärille ei kirjoiteta lainausmerkkejä. Itse asiassa luvun ympärille kirjoitettavat lainausmerkit tarkoittavat, että kyseessä ei ole luku vaan merkkijono (joka tosin saattaa sisältää numeroita).
 
 ```python
-ika = 24  # `ikä` on muuttuja, jonka sisältönä on kokonaisluku
+ika = 24  # ikä on muuttuja, jonka sisältönä on kokonaisluku
 print(ika)
 ```
 Ohjelma tulostaa:
@@ -306,6 +306,7 @@ Ohjelma tulostaa:
 ```
 TypeError: unsupported operand type(s) for +: 'str' and 'int'
 ```
+
 -Python kertoo, ettei kahden erityyppisen arvon yhdistäminen toimi. Tässä tapauksessa arvon `"Tulos on"` tyyppi on merkkijono ja arvon `tulos` tyyppi on kokonaisluku. Jos haluamme tulostaa yhdellä komennolla merkkijonon ja luvun, yhdistäminen onnistuu kuitenkin muuttamalla luku merkkijonoksi `str`-funktiolla. Esimerkiksi:
 
 ```python
@@ -316,3 +317,15 @@ Ohjelma tulostaa:
 ```
 Tulos on 250
 ```
+
+-Toinen mahdollisuus on käyttää pilkkua `print`-komennossa. Tällöin komento tulostaa kaikki pilkuilla erotetut arvot riippumatta niiden tyypistä
+
+```python
+tulos = 10 * 25
+print("Tulos on", tulos)
+```
+Ohjelma tulostaa:
+```
+Tulos on 250
+```
+-Huomaa, että tässä tapauksessa arvojen väliin ilmestyy automaattisesti yksi välilyönti tulostuksessa.
