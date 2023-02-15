@@ -224,3 +224,29 @@ Anna toinen sana: käyttäjä antaa toisen sanan esim. peitto jonka jälkeen tul
 peitto
 kaappi (tätä ei kysytä käyttäjältä koska se on aikaisemmin itse päätetty ylhäällä että sana on kaappi)
 ```
+
+-Muuttujan sisältö siis vaihtuu jokaisen sijoituksen yhteydessä.
+-Muuttujan uusi arvo voi myös perustua sen vanhaan arvoon. Esimerkiksi seuraavassa muuttuja sana saa ensin arvoksi käyttäjän syötteen. Tämän jälkeen muuttuja saa arvoksi vanhan arvonsa, jonka perään on lisätty kolme huutomerkkiä:
+
+```python
+sana = input("Anna sana: ")
+print(sana)
+
+sana = sana + "!!!"
+print(sana)
+```
+Ohjelma tulostaa:
+```
+Anna sana: käyttäjä antaa sanan esim. testi jonka jälkeen tulostuu
+testi
+testi!!!
+```
+
+###Lisää muuttujan nimen valinnasta
+Muuttujat kannattaa nimetä niiden käyttötarkoituksen mukaan. Esimerkiksi jos muuttujassa on sana, nimi sana on parempi kuin a.
+
+Python ei rajoita muuttujien nimien pituutta, mutta eräitä muita sääntöjä muuttujien nimiin liittyy. Nimen täytyy alkaa kirjaimella ja se saa sisältää vain kirjaimia, numeroita ja alaviivoja _.
+
+Huomaa myös, että pienet ja isot kirjaimet ovat eri merkkejä. Muuttuja nimi on siis eri muuttuja kuin Nimi tai NIMI.
+
+Pythonissa muuttujien nimet on tapana kirjoittaa pienillä kirjaimilla. Jos nimessä on useita sanoja, niiden välissä on alaviiva.
