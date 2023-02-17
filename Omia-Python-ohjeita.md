@@ -426,3 +426,25 @@ Ohjelma tulostaa:
 ```
 Keskiarvo: 1.6233333333333333
 ```
+
+```python
+x = 27  # Nämä luvut voi vaihtaa ja silti laskutoimitukset toimii koska siinä on f
+y = 15
+
+yhteenlasku = (x + y)
+vahennyslasku = (x - y)
+kertolasku = (x * y)
+jakolasku = (x / y)
+
+print(f'{x} + {y} = {yhteenlasku}')
+print(f'{x} - {y} = {vahennyslasku}')
+print(f'{x} * {y} = {kertolasku}')
+print(f'{x} / {y} = {jakolasku}')
+```
+Ohjelma tulostaa:
+```
+27 + 15 = 42
+27 - 15 = 12
+27 * 15 = 405
+27 / 15 = 1.8
+```
