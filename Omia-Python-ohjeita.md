@@ -448,3 +448,20 @@ Ohjelma tulostaa:
 27 * 15 = 405
 27 / 15 = 1.8
 ```
+
+## Jos `print`-komennolle annetaan lisäparametri `end='', ohjelma ei tulosta seuraavaa rivinvaihtoa merkkijonon jälkeen. end='' vaikuttaa aina vain seuraavaan riviin.
+
+```python
+# Koska kaikkien perässä on ,end='' tulostuu nyt kaikki printit yhdellä riville. 
+print(5, end='')
+print(" + ", end='')
+print(8, end='')
+print(" - ", end='')
+print(4, end='')
+print(" = ", end='')
+print(5 + 8 - 4) # Tässä ei tarvita koska ei ole seuraavaa riviä
+```
+Ohjelma tulostaa:
+```
+5 + 8 - 4 = 9
+```
