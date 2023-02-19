@@ -459,9 +459,24 @@ print(8, end='')
 print(" - ", end='')
 print(4, end='')
 print(" = ", end='')
-print(5 + 8 - 4) # Tässä ei tarvita koska ei ole seuraavaa riviä
+print(5 + 8 - 4) # Tässä ei tarvita `end=''`koska ei ole seuraavaa riviä
 ```
 Ohjelma tulostaa:
 ```
 5 + 8 - 4 = 9
 ```
+
+## Laskentaa luvuilla
+
+| Merkki | Merkitys | Esimerkki | Tulos |
+|---|---|---|---|
+| `+` | Yhteenlasku | `2 + 4` | `6` |
+| `-` | Vähennyslasku | `10 - 2.5` | `7.5` |
+| `*` | Kertolasku | `-2 * 123` | `-246` |
+| `/` | Jakolasku (liukuluku) | `9 /2` | `4.5`|
+| `//` | Jakolasku (kokonaisluku) | `9 // 2` | `4` |
+| `%` | Jakojäännös | `9 % 2`| `1` |
+| `**` | Potenssi | `2 ** 3`| `8` |
+
+- Laskujärjestys: potenssilaskut, kerto- ja jakolaskut ja lopuksi yhteen- ja vähennyslaskut. Järjestysvoidaan muuttaa sulkujen avulla.
+
