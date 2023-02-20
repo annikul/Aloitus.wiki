@@ -478,5 +478,51 @@ Ohjelma tulostaa:
 | `%` | Jakojäännös | `9 % 2`| `1` |
 | `**` | Potenssi | `2 ** 3`| `8` |
 
-- Laskujärjestys: potenssilaskut, kerto- ja jakolaskut ja lopuksi yhteen- ja vähennyslaskut. Järjestysvoidaan muuttaa sulkujen avulla.
+-Laskujärjestys: potenssilaskut, kerto- ja jakolaskut ja lopuksi yhteen- ja vähennyslaskut. Järjestysvoidaan muuttaa sulkujen avulla.
 
+```python
+print(2 + 3 * 3)
+print((2 + 3) * 3)
+```
+Ohjelma tulostaa:
+```
+11
+15
+```
+
+## Operandit, operaattorit ja tyypit
+-Laskutoimituksen osana on yleensä operandeja ja operaattoreita:
+<img width="324" alt="Screenshot 2023-02-19 at 18 57 26" src="https://user-images.githubusercontent.com/122267866/219962703-8321c07b-6d13-4ec4-924e-802943f630b5.png">
+
+-Yleensä operandien tyyppi ratkaisee lopputuloksen tyypin: jos lasketaan yhteen kaksi kokonaislukua, myös tulos on kokonaisluku. Jos taas vähennetään liukuluku toisesta liukuluvusta, myös tulos on liukuluku. Itse asiassa tulos on liukuluku, jos edes yksi operandeista lausekkeessa on liukuluku.
+-Jakolasku / muodostaa Pythonissa poikkeuksen sääntöön: sen tulos on liukuluku, vaikka operandit olisivatkin kokonaislukuja (esim. 1 / 5 tuottaa liukuluvun 0.2).
+
+```python
+pituus = 172.5
+paino = 68.55
+
+# Painoindeki lasketaan jakamalla paino pituuden neliöllä
+# Pituus ilmoitetaan kaavassa metreinä
+bmi = paino / (pituus / 100) ** 2
+
+print(f'Painoindeksi on {bmi}')
+```
+Ohjelma tulostaa:
+```
+Painoindeksi on 23.037177063642087
+```
+
+-Huomaa, että Pythonissa on myös kokonaislukujakolaskuoperaattori //, joka tuottaa kokonaisluvun, jos sen operandit ovat kokonaislukuja. Vastaus pyöristetään alaspäin kokonaisluvuksi
+
+```python
+x = 3
+y = 2
+
+print(f'/operaattori {x/y}')
+print(f'//operaattori {x//y}')
+```
+Ohjelma tulostaa:
+```
+/-operaattori 1.5
+//-operaattori 1
+```
