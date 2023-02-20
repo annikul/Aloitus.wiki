@@ -1,5 +1,5 @@
-## funktioita = input
-## tyyppejä = int = kokonaisluku (27), str = teksti eli silloin on hipsut (Moi)(100), float = liukuluku (27.6)
+### funktioita = input
+### tyyppejä = int = kokonaisluku (27), str = teksti eli silloin on hipsut (Moi)(100), float = liukuluku (27.6)
 
 ## Komento `print` 
 -Lainausmerkeillä merkitään merkkijono, joka tulostuu ruudulle sellaisenaan
