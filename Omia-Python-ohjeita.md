@@ -85,7 +85,7 @@ print("Moi vaan, " + nimi)
 ```
 Ohjelma tulostaa:
 ```
-Anna nimesi: tähän käyttäjä antaa nimensä esim. Pekka Python jonka jälkeen tulostuu
+Anna nimesi: # Käyttäjä antaa nimensä esim. Pekka Python jonka jälkeen tulostuu
 Moi vaan, Pekka Python
 ```
 
@@ -103,7 +103,7 @@ print(nimi + " on aika kiva nimi.")
 ```
 Ohjelma tulostaa:
 ```
-Anna nimesi: tähän käyttäjä antaa nimensä esim. Pauli Python jonka jälkeen tulostuu
+Anna nimesi: # Käyttäjä antaa nimensä esim. Pauli Python jonka jälkeen tulostuu
 Moi, Pauli Python!
 Pauli Python on aika kiva nimi.
 ```
@@ -116,7 +116,7 @@ print('Moi ' + nimi + '! Varmistan vielä: nimesi on siis ' + nimi + '?')
 ```
 Ohjelma tulostaa:
 ```
-Anna nimesi: tähän käyttäjä antaa nimensä esim. Leo jonka jälkeen tulostuu
+Anna nimesi: # Käyttäjä antaa nimensä esim. Leo jonka jälkeen tulostuu
 Moi Leo! Varmistan vielä: nimesi on siis Leo?
 ```
 
@@ -134,9 +134,9 @@ print("Lempinimesi: " + lempinimi)
 ```
 Ohjelma tulostaa:
 ```
-Anna nimesi: tähän käyttäjä antaa nimensä esim. Nassu jonka jälkeen tulostuu
-Anna sähköpostiosoitteesi: tähän käyttäjä antaa s.postinsa esim. nassu@gmail.com jonka jälkeen tulostuu
-Anna lempinimesi: tähän käyttäjä antaa lempinimensä esim. naskali jonka jälkeen tulostuu
+Anna nimesi: # Käyttäjä antaa nimensä esim. Nassu jonka jälkeen tulostuu
+Anna sähköpostiosoitteesi: # Kyttäjä antaa s.postinsa esim. nassu@gmail.com jonka jälkeen tulostuu
+Anna lempinimesi: # Käyttäjä antaa lempinimensä esim. naskali jonka jälkeen tulostuu
 Varmistetaan vielä, että tiedot menivät oikein
 Nimesi: Nassu
 Sähköpostiosoitteesi: nassu@gmail.com
@@ -185,7 +185,7 @@ print("Moi, " + nimi)
 ```
 Ohjelma tulostaa: 
 ```
-Anna nimesi: käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
+Anna nimesi: # Käyttäjä antaa nimensä esim. Lenni jonka jälkeen tulostuu
 Moi, Lenni
 ```
 
@@ -221,11 +221,11 @@ print(sana)
 ```
 Ohjelma tulostaa:
 ```
-Anna sana: käyttäjä antaa sanan esim. tyyny jonka jälkeen tulostuu
+Anna sana: # Käyttäjä antaa sanan esim. tyyny jonka jälkeen tulostuu
 tyyny
-Anna toinen sana: käyttäjä antaa toisen sanan esim. peitto jonka jälkeen tulostuu
+Anna toinen sana: # Käyttäjä antaa toisen sanan esim. peitto jonka jälkeen tulostuu
 peitto
-kaappi (tätä ei kysytä käyttäjältä koska se on aikaisemmin itse päätetty ylhäällä että sana on kaappi)
+kaappi # tätä ei kysytä käyttäjältä koska se on aikaisemmin itse päätetty ylhäällä että sana on kaappi
 ```
 
 -Muuttujan sisältö siis vaihtuu jokaisen sijoituksen yhteydessä.
@@ -240,7 +240,7 @@ print(sana)
 ```
 Ohjelma tulostaa:
 ```
-Anna sana: käyttäjä antaa sanan esim. testi jonka jälkeen tulostuu
+Anna sana: # Käyttäjä antaa sanan esim. testi jonka jälkeen tulostuu
 testi
 testi!!!
 ```
@@ -449,7 +449,8 @@ Ohjelma tulostaa:
 27 / 15 = 1.8
 ```
 
-## Jos `print`-komennolle annetaan lisäparametri `end='', ohjelma ei tulosta seuraavaa rivinvaihtoa merkkijonon jälkeen. end='' vaikuttaa aina vain seuraavaan riviin.
+## `print`-komennon lisäparametri
+# Jos `print`-komennolle annetaan lisäparametri `end='', ohjelma ei tulosta seuraavaa rivinvaihtoa merkkijonon jälkeen. end='' vaikuttaa aina vain seuraavaan riviin.
 
 ```python
 # Koska kaikkien perässä on ,end='' tulostuu nyt kaikki printit yhdellä riville. 
@@ -526,3 +527,40 @@ Ohjelma tulostaa:
 /-operaattori 1.5
 //-operaattori 1
 ```
+
+## Merkkijonon muuttaminen kokonaisluvuksi.
+-Voimme muuttaa merkkijonon kokonaisluvuksi funktiolla `int`. Seuraava ohjelma lukee käyttäjältä syntymävuoden muuttujaan syote ja luo sitten toisen muuttujan vuosi, jossa on vuosi kokonaisluvuksi muutettuna. Tämän jälkeen voimme suorittaa laskun 2023-vuosi, jossa on mukana käyttäjän antama vuosi.
+
+```
+python
+syote = input("Minä vuonna olet syntynyt? ")
+vuosi = int(syote)
+print(f"Ikäsi vuoden 2023 lopussa: {2023 - vuosi}" )
+```
+Ohjelma tulostaa:
+```
+Minä vuonna olet syntynyt? # Käyttäjä antaa vuosiluvun esim. 1989, jonka jälkeen tulostuu
+Ikäsi vuoden 2023 lopussa: 34
+```
+
+## Merkkijonon muuttaminen liukuluvuksi.
+-Voimme muuttaa merkkijonon liukuluvuksi fuktiolla `float`. Seuraava ohjelma kysyy käyttäjän painon ja pituuden ja laskee näiden tietojen avulla painoindeksin.
+
+```python
+pituus = float(input('Anna pituus: '))
+paino = float(input('Anna paino: '))
+
+pituus = pituus / 100
+bmi = paino /pituus ** 2
+
+print(f'Painoindeksi on {bmi}')
+```
+Ohjelma tulostaa:
+```
+Anna pituus: 163
+Anna paino: 74.45
+Painoindeksi on 28.02137829801649
+```
+
+
+
