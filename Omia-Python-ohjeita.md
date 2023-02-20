@@ -531,8 +531,7 @@ Ohjelma tulostaa:
 ## Merkkijonon muuttaminen kokonaisluvuksi.
 -Voimme muuttaa merkkijonon kokonaisluvuksi funktiolla `int`. Seuraava ohjelma lukee käyttäjältä syntymävuoden muuttujaan syote ja luo sitten toisen muuttujan vuosi, jossa on vuosi kokonaisluvuksi muutettuna. Tämän jälkeen voimme suorittaa laskun 2023-vuosi, jossa on mukana käyttäjän antama vuosi.
 
-```
-python
+```python
 syote = input("Minä vuonna olet syntynyt? ")
 vuosi = int(syote)
 print(f"Ikäsi vuoden 2023 lopussa: {2023 - vuosi}" )
