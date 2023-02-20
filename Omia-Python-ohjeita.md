@@ -450,7 +450,7 @@ Ohjelma tulostaa:
 ```
 
 ## `print`-komennon lisäparametri
-# Jos `print`-komennolle annetaan lisäparametri `end='', ohjelma ei tulosta seuraavaa rivinvaihtoa merkkijonon jälkeen. end='' vaikuttaa aina vain seuraavaan riviin.
+-Jos `print`-komennolle annetaan lisäparametri `end='', ohjelma ei tulosta seuraavaa rivinvaihtoa merkkijonon jälkeen. end='' vaikuttaa aina vain seuraavaan riviin.
 
 ```python
 # Koska kaikkien perässä on ,end='' tulostuu nyt kaikki printit yhdellä riville. 
@@ -561,5 +561,39 @@ Anna paino: 74.45
 Painoindeksi on 28.02137829801649
 ```
 
+-Luku kertaa viisi
 
+```python
+luku = int(input('Anna luku: '))
+yhteensa = luku * 5
 
+print(f'Kun kerrotaan: {luku} luvulla 5, saadaan {yhteensa}')
+
+# luku = int(input('Anna luku: ')) * 5 (jos pitäsi saada vain loppu summa niin voit tehdä kaiken yhdelle riville)
+# print(luku)
+````
+Ohjelma tulostaa:
+```
+Anna luku: # Käyttäjä antaa jonkun luvun esim. 5
+Kun kerrotaan: 5 luvulla 5, saadaan 25
+```
+
+-Nimi ja ikä
+
+```python
+nimi = input('Anna nimi: ') # on parempi laittaa ikä erikseen
+vuosi = int(input ('Anna syntymävuosi: ')) 
+ika = 2023 - vuosi # on parempi laittaa ikä erikseen kuin vuodenkaa samaan
+
+print(f'Moi {nimi}, olet {ika} vuotta vanha vuoden 2023 lopussa')
+```
+Ohjelma tulostaa:
+```
+Anna nimi: # Käyttäjä antaa nimen esim. Nassu. Tulostuu
+Anna syntymävuosi: # Käyttäjä antaa syntymävuoden esim. 2020. Tulostuu
+Moi Nassu, olet 3 vuotta vanha vuoden 2023 lopussa
+```
+
+## Muuttujien käyttöä
+-Ohjelma laskee kolmen käyttäjän syöttämän luvun yhteen.
+```
