@@ -539,6 +539,13 @@ Minä vuonna olet syntynyt? # Käyttäjä antaa vuosiluvun esim. 1989, jonka jä
 Ikäsi vuoden 2023 lopussa: 34
 ```
 
+-Yleensä ei kannata luoda kahta muuttujaa (tässä `syöte` ja `vuosi`) lukuarvon lukemista varten, vaan voimme samalla kertaa lukea merkkijonon `ìnput`-funktiolla ja muuttaa sen kokonaisluvuksi `int`-funktiolla
+
+```python
+vuosi = int(input('Minä vuonna olet syntynyt? '))
+print(f'Ikäsi vuoden 2020 lopussa: {2020 - vuosi}' )
+```
+
 ## Merkkijonon muuttaminen liukuluvuksi.
 -Voimme muuttaa merkkijonon liukuluvuksi fuktiolla `float`. Seuraava ohjelma kysyy käyttäjän painon ja pituuden ja laskee näiden tietojen avulla painoindeksin.
 
@@ -558,7 +565,7 @@ Anna paino: 74.45
 Painoindeksi on 28.02137829801649
 ```
 
--Luku kertaa viisi
+-Ohjelma kysyy käyttäjältä lukua ja tulostaa luvun kerrottuna viidellä.
 
 ```python
 luku = int(input('Anna luku: '))
@@ -575,7 +582,7 @@ Anna luku: # Käyttäjä antaa jonkun luvun esim. 5
 Kun kerrotaan: 5 luvulla 5, saadaan 25
 ```
 
--Nimi ja ikä
+-Ohjelma kysyy käyttäjältä tämän nimen ja syntymävuoden ja tulostaa sitten viestin.
 
 ```python
 nimi = input('Anna nimi: ') # on parempi laittaa ikä erikseen
