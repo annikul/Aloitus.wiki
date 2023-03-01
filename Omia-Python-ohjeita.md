@@ -600,4 +600,19 @@ Moi Nassu, olet 3 vuotta vanha vuoden 2023 lopussa
 
 ## Muuttujien käyttöä
 -Ohjelma laskee kolmen käyttäjän syöttämän luvun yhteen.
+
+```python
+luku1 = int(input('Ensimmäinen luku: '))
+luku2 = int(input('Toinen luku: '))
+luku3 = int(input('Kolmas luku: '))
+
+summa = luku1 + luku2 + luku3
+print(f'Lukujen summa: {summa}')
+```
+Ohjelma tulostaa:
+```
+Ensimmäinen luku: # Käyttäjä antaa luvun esim. 5
+Toinen luku: # Käyttäjä antaa luvun esim. 21
+Kolmas luku: # Käyttäjä antaa luvun esim. 7
+Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
 ```
