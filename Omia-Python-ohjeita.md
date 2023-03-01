@@ -616,3 +616,43 @@ Toinen luku: # Käyttäjä antaa luvun esim. 21
 Kolmas luku: # Käyttäjä antaa luvun esim. 7
 Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
 ```
+
+-Kaikki käyttäjän syötteet luetaan muuttujaan luku, jonka arvolla kasvatetaan muuttujan summa arvoa joka kerta sen jälkeen kun käyttäjältä on saatu uusi syöte.
+
+Seuraava komento siis kasvattaa muuttujassa summa olevaa arvoa muuttujan luku arvolla. Esimerkiksi jos ennen komentoa summa on 3 ja luku on 2, niin komennon suorittamisen jälkeen muuttujan summa arvona on 5.
+```
+summa = summa + luku
+```
+Koska muuttujan arvon kasvattaminen on usein tarvittava toiminto, voimme kirjoittaa sen myös lyhyemmin näin:
+```
+summa += luku
+```
+-Tämän avulla saamme kirjoitettua ohjelman koodin tiiviimmin
+
+```python
+summa = 0
+
+luku = int(input('Ensimmäinen luku: '))
+summa += luku
+
+luku = int(input('Toinen luku: '))
+summa += luku
+
+luku = int(input('Kolmas luku: '))
+summa += luku
+
+print(f'Lukujen summa: {summa}')
+```
+Ohjelma tulostaa:
+```
+Ensimmäinen luku: # Käyttäjä antaa luvun esim. 5
+Toinen luku: # Käyttäjä antaa luvun esim. 21
+Kolmas luku: # Käyttäjä antaa luvun esim. 7
+Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
+```
+
+-Apumuuttujaa luku ei välttämättä tarvita ollenkaan. Käyttäjän antamat syötteet voitaisiin lisätätä yksi kerrallaan muuttujaan summa myös seuraavasti:
+
+```python
+
+```
