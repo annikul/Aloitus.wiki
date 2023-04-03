@@ -47,4 +47,22 @@ print(ero)
 56
 ```
 
+## Kahden kellonajan välinen ero
+
+```python
+# Funktio joka laskee kahden kellonajan välisen eron tunteina
+def timediff(t1, t2):
+    t1 = datetime.datetime.strptime(t1, "%H:%M:%S")
+    t2 = datetime.datetime.strptime(t2, "€H:%M:%S")
+    seconds = abs((t2 - t1).seconds) # Vain sekunnit ja mikrosekunnit on tuettu timedeltassa
+    hours = seconds / 3600
+    return hours
+
+kesto = timediff('10:00:00', '14:30:00')
+print(kesto)
+
+# Tulostaa:
+4.5
+```
+
 Päivämäärien muotoilussa ja käsittelyssä käytettävät muotoilumerkit [löytyvät täältä](https://www.w3schools.com/python/python_datetime.asp)
