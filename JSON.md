@@ -22,5 +22,5 @@ JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa t
 |--|--|
 `open(file,mode)` | Avaa nimetyn tiedoston (file) haluttuun tilaan (mode)
 `file.close()`| Sulkee tiedoston file
-`r` | Lukumoodi: tiedostoa voi vain lukea, mutta ei muokata
+`'r'` | Lukumoodi: tiedostoa voi vain lukea, mutta ei muokata
 
