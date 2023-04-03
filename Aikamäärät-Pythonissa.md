@@ -1,34 +1,49 @@
 # Päivämäärät ja kellonajat
 Python ei suoraan sisällä päivämäärä-kellonaika tietotyyppejä. Ne saa käyttöön pythonin perusasennukseen kuuluvan kirjaston avulla.
 
-```python
-# Esimerkkejä päivämäärien, tiedostojen ja JSON-tiedostojen käytöstä
+## Päivänmäärän muodostaminen
 
+```python
 import datetime # Pythonin sisäinen kirjasto aikamuotojen käsittelyyn
 
 # Päiväyksen muodostuminen
-
 year = 2023
 mont = 3
 day = 17
-
 date = datetime.datetime(year, mont, day)
-
 print(date)
-```
-Tulostaa:
-```
+
+# Tulostaa:
 2023-03-17 00:00:00
 ```
 
+## Kuluva päivä ja kellonaika
+
 ```python
 # Kuluvan päivän ja kellonajan selvittäminen
+import datetime # Pythonin sisäinen kirjasto aikamuotojen käsittelyyn
 
 just_now = datetime.datetime.now()
 
 print(just_now)
-```
-Tulostaa: 
-```
+
+# Tulostaa: 
 2023-03-31 12:50:43.344971
+```
+
+## Kahden päivämäärän ero päivinä
+
+```python
+# Funktio joka laskee päivämäärien eron päivinä
+
+def datediff(d1, d2):  # muuttuja on datediff voi olla minkä niminen vain
+    d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")  # eka pvä. Pitää olla 2 datetime eka on moduulista toka on tähä tarkotettu
+    d2 = datetime.datetime.strptime(d2, "%Y-%m-%d")   # toka pvä
+    return abs((d2 - d1).days)    # abs = jos menee negatiiviseksi abs muuttaa sen positiiviseksi. Muuttaa eron päiviksi. 
+                                   # Voisi muuttaa myös vuosiksi, kuukausiksi (days)
+ero = datediff('2023-03-17', '2023-01-20') # Tässä eka on d1 ja toka d2. Tässä annetaan d1, d2 kysy indre?
+print(ero)
+
+# Tulostaa:
+56
 ```
