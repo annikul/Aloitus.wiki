@@ -35,7 +35,6 @@ print(just_now)
 
 ```python
 # Funktio joka laskee päivämäärien eron päivinä
-
 def datediff(d1, d2):  # muuttuja on datediff voi olla minkä niminen vain
     d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")  # eka pvä. Pitää olla 2 datetime eka on moduulista toka on tähä tarkotettu
     d2 = datetime.datetime.strptime(d2, "%Y-%m-%d")   # toka pvä
@@ -47,3 +46,5 @@ print(ero)
 # Tulostaa:
 56
 ```
+
+Päivämäärien muotoilussa ja käsittelyssä käytettävät muotoilumerkit [löytyvät täältä](https://www.w3schools.com/python/python_datetime.asp)
