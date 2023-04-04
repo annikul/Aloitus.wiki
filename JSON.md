@@ -1,3 +1,4 @@
+-Deserialization of JSON tarkoittaa lukea json tiedostoa
 # Javascript Object Notation
 JSON on menetelmä objektien ominaisuuksien tallentamisen avain-arvo-pareina. JSON-objektit ovat tekstimuotoisia (merkkijonoja) ja ne voidaan tallentaa suoraan tekstitiedostoon joko yksittäisinä objekteina tai objekteista muodostuvana listana. JSON-tuki on Pythonin sisäänrakennettu kirjasto.
 
