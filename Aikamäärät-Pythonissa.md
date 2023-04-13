@@ -10,7 +10,7 @@ import datetime # Pythonin sisäinen kirjasto aikamuotojen käsittelyyn
 year = 2023
 mont = 3
 day = 17
-date = datetime.datetime(year, mont, day)
+date = datetime.datetime(year, month, day)
 print(date)
 
 # Tulostaa:
