@@ -35,7 +35,8 @@ Tekstimuoto on oletus.
 Perinteistä tapaa noudattaen tiedosto voidaan luoda seuraavasti:
 ```python
 # Luodaan tiedosto
-file_to_use = open('kuntoilijat.json', 'x').    # kuntoilijat on keksitty voisi olla mikä vain. (x) = on se tila eli luodaan tiedosto
+file_to_use = open('kuntoilijat.json', 'x').    
+# kuntoilijat on keksitty voisi olla mikä vain. (x) = on se tila eli luodaan tiedosto
 file_to_use.close() # Suljetaan tiedosto operaation jälkeen AINA
 ```
 
@@ -44,7 +45,7 @@ Perinteisellä tavalla toteutettu tallennus näyttää seuraavalta
 ```python
 # Kirjoitetaan tiedostoon JSON-objekti
 file_to_use = open('kuntoilijat.json', 'w')
-json.dump(jumppari, file_to_use) # Muutetaan sanakirja JSON-muotoon ja tallennetaan se
+json.dump(jumppari, file_to_use) # Muutetaan sanakirja JSON-muotoon, tallennetaan se
 file_to_use.close() # Suljetaan tiedosto
 ```
 
